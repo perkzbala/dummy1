@@ -1,0 +1,1239 @@
+{
+  "last_updated": "2026-05-03 12:45 UTC",
+  "sources": [
+    {
+      "id": "ms_natalizumab",
+      "source_name": "Natalizumab — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/natalizumab/",
+      "filename": "ms_natalizumab.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "natalizumab",
+        "immunotherapy",
+        "jcv",
+        "pml",
+        "lab_monitoring",
+        "wash_out"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "f257c7458ab5136ec62a309db3298e8ee3e3f4d958a27c7d901537a691226648",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {
+        "dc887e071495832a5c08d2b16e51f7f8f28eceb5d150369931c8b843e12772e0": {
+          "url": "https://ms-qualitaetshandbuch.de/wp-content/uploads/2024/03/Natalizumab-Abb.1-1024x809.png",
+          "extracted_text": "## Abbildung 1: PML-Risikoabschätzung bei Natalizumab-Therapie\n\n### Entscheidungsbaum: Anti-JCV-Antikörperstatus\n\n**Negativ:** 0,1/1.000 Patienten\n\n**Positiv:** → siehe Tabelle unten\n\n---\n\n### PML-Risikoabschätzung pro 1.000 Patienten\n\n| Natalizumab-Behandlungsdauer | Patienten ohne immunsuppressive Behandlung – ohne Indexwert | Patienten ohne immunsuppressive Behandlung – Antikörperindex ≤ 0,9 | Patienten ohne immunsuppressive Behandlung – Antikörperindex > 0,9 ≤ 1,5 | Patienten ohne immunsuppressive Behandlung – Antikörperindex > 1,5 | Patienten mit vorangegangener immunsuppressiver Behandlung |\n|---|---|---|---|---|---|\n| 1–12 Monate | 0,1 | 0,1 | 0,1 | 0,2 | 0,3 |\n| 13–24 Monate | 0,6 | 0,1 | 0,3 | 0,9 | 0,4 |\n| 25–36 Monate | 2 | 0,2 | 0,8 | 3 | 4 |\n| 37–48 Monate | 4 | 0,4 | 2 | 7 | 8 |\n| 49–60 Monate | 5 | 0,5 | 2 | 8 | 8 |\n| 61–72 Monate | 6 | 0,6 | 3 | 10 | 6 |"
+        },
+        "c5ef8118e99daea5803ed1d7ce84cf8b065a9d9382fcd9382b5e4696e904293a": {
+          "url": "https://ms-qualitaetshandbuch.de/wp-content/uploads/2024/03/Natalizumab-Abb.2-1-1024x591.png",
+          "extracted_text": "# Abbildung 2: PML-Risikostratifizierung bei mit Natalizumab behandelten MS-Patienten\n\n## Vollständige Extraktion aller sichtbaren Inhalte\n\n---\n\n### Ebene 1 – Gesamtpopulation\n\n**Mit Natalizumab behandelte MS-Patienten**\nPML-Fälle (N = 422) | Patienten (N = 100.000) | (PML-Risiko 1:237)\n\n---\n\n### Ebene 2 – JCV-Serostatus\n\n| | **JCV-negativ** | **JCV-positiv** |\n|---|---|---|\n| PML-Fälle | n = 4 | n = 418 |\n| Patienten | n = 45.000 | n = 55.000 |\n| PML-Risiko | < 1:10.000 | 1:132 |\n\n---\n\n### Ebene 3 – Behandlungsdauer (nur JCV-positiv)\n\n| | **1–24 Monate** | **> 24 Monate** |\n|---|---|---|\n| PML-Fälle | n = 59 | n = 359 |\n| Patienten | n = 55.000 | n = 31.680 |\n| PML-Risiko | 1:932 | 1:88 |\n\n---\n\n### Ebene 4 – Vorhergehende Immunsuppression (IS)\n\n| | **1–24 Monate** | **1–24 Monate** | **> 24 Monate** | **> 24 Monate** |\n|---|---|---|---|---|\n| | **Vorhergehende IS** | **Keine vorhergehende IS** | **Vorhergehende IS** | **Keine vorhergehende IS** |\n| PML-Fälle | n = 25 | n = 34 | n = 151 | n = 208 |\n| Patienten | n = 8.250 | n = 46.750 | n = 4.752 | n = 26.928 |\n| PML-Risiko | 1:330 | 1:1.375 | 1:31 | 1:129 |\n\n---\n\n### Ebene 5 – JCV-Index (nur bei „Keine vorhergehende IS\")\n\n#### Gruppe: 1–24 Monate / Keine vorhergehende IS\n\n| | **JCV-Index < 0,9** | **JCV-Index > 0,9** |\n|---|---|---|\n| PML-Fälle | n = 1 | n = 33 |\n| Patienten | n = 11.688 | n = 35.062 |\n| PML-Risiko | < 1:10.000 | 1:1.062 |\n\n#### Gruppe: > 24 Monate / Keine vorhergehende IS\n\n| | **JCV-Index < 0,9** | **JCV-Index > 0,9** |\n|---|---|---|\n| PML-Fälle | n = 9 | n = 199 |\n| Patienten | n = 6.732 | n = 20.196 |\n| PML-Risiko | 1:748 | 1:101 |"
+        }
+      },
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\ms_natalizumab_20260503_dc887e07.png",
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\ms_natalizumab_20260503_c5ef8118.png"
+      ],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "PML",
+          "JCV",
+          "Natalizumab",
+          "300 mg",
+          "Halbwertszeit"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "Halbwertszeit",
+            "min": 10,
+            "max": 25,
+            "unit": "Tage"
+          },
+          {
+            "keyword": "JCV",
+            "type": "string_present"
+          },
+          {
+            "keyword": "1,5",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_ocrelizumab",
+      "source_name": "Ocrelizumab — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/ocrelizumab/",
+      "filename": "ms_ocrelizumab.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "ocrelizumab",
+        "immunotherapy",
+        "b_cell_depletion",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "3eb6fa78e89fda33523a06cde924d1e39c8d9a0b259e17567e3a77a3ab18ccc3",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Ocrelizumab",
+          "600 mg",
+          "Dosierung",
+          "Kontraindikation",
+          "IgG"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "600 mg",
+            "type": "string_present"
+          },
+          {
+            "keyword": "IgG",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_ofatumumab",
+      "source_name": "Ofatumumab — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/ofatumumab/",
+      "filename": "ms_ofatumumab.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "ofatumumab",
+        "immunotherapy",
+        "b_cell_depletion",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "57f30c58860456c7f8148b2f55b8b1929fbea582124630c8f35da62f6daee0a2",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Ofatumumab",
+          "20 mg",
+          "Dosierung",
+          "Kontraindikation"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "20 mg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_cladribine",
+      "source_name": "Cladribin — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/cladribin/",
+      "filename": "ms_cladribine.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "cladribine",
+        "immunotherapy",
+        "lymphopenia",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "2b0a3036def2d8456a7bd4a82a736114d6632a8446d3ca59d9f19d9a7efb57b9",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Cladribin",
+          "Dosierung",
+          "Kontraindikation",
+          "Lymphozyten"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "Lymphozyten",
+            "type": "string_present"
+          },
+          {
+            "keyword": "500",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_alemtuzumab",
+      "source_name": "Alemtuzumab — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/alemtuzumab/",
+      "filename": "ms_alemtuzumab.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "alemtuzumab",
+        "immunotherapy",
+        "autoimmunity",
+        "lab_monitoring",
+        "wash_out"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "04cd3a6da9914030f01af5a766f4780fb672a25cd548584ed1632ad0ca38856f",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Alemtuzumab",
+          "12 mg",
+          "Dosierung",
+          "Kontraindikation",
+          "Autoimmun"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "12 mg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_fingolimod",
+      "source_name": "Fingolimod — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/fingolimod/",
+      "filename": "ms_fingolimod.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "fingolimod",
+        "s1p_modulator",
+        "immunotherapy",
+        "rebound",
+        "wash_out",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "2719dd0cca3170ea589628b8de638519120b0bd8c62f7984612dbfc4a4c81bb5",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Fingolimod",
+          "0,5 mg",
+          "Dosierung",
+          "Kontraindikation",
+          "Rebound"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "0,5 mg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_siponimod",
+      "source_name": "Siponimod — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/siponimod/",
+      "filename": "ms_siponimod.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "siponimod",
+        "s1p_modulator",
+        "immunotherapy",
+        "spms",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "9bd1840996a30588b2823c6fa2eb359950ec0d17755b88146815d443ccc56db0",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Siponimod",
+          "Dosierung",
+          "Kontraindikation",
+          "SPMS"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_ozanimod",
+      "source_name": "Ozanimod — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/ozanimod/",
+      "filename": "ms_ozanimod.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "ozanimod",
+        "s1p_modulator",
+        "immunotherapy",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "6ebb1eb2e57b8115c86da153128ce27d4e74ff9997b7783f74be13c0dd20faaa",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Ozanimod",
+          "Dosierung",
+          "Kontraindikation"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_ponesimod",
+      "source_name": "Ponesimod — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/ponesimod/",
+      "filename": "ms_ponesimod.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "ponesimod",
+        "s1p_modulator",
+        "immunotherapy",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "39f22749bce50225414e32ebe7514e3b7ad417d7426a480f55c2aeb270f6da46",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Ponesimod",
+          "Dosierung",
+          "Kontraindikation"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_teriflunomide",
+      "source_name": "Teriflunomid — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/teriflunomid/",
+      "filename": "ms_teriflunomide.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "teriflunomide",
+        "immunotherapy",
+        "lab_monitoring",
+        "pregnancy"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "f5ff80952d0589d06a92ba964e21bf9e7683daf17cb263e515875b632ea171be",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Teriflunomid",
+          "14 mg",
+          "Dosierung",
+          "Kontraindikation",
+          "Schwangerschaft"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "14 mg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_dimethylfumarate",
+      "source_name": "Dimethylfumarat — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/dimethylfumarat/",
+      "filename": "ms_dimethylfumarate.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "dimethyl_fumarate",
+        "immunotherapy",
+        "lymphopenia",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "17d11dbb2462019c7d3003075ea621327d2e7fae48f757d509afe38e3e1387d4",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Dimethylfumarat",
+          "Dosierung",
+          "Kontraindikation",
+          "Lymphozyten"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_ublituximab",
+      "source_name": "Ublituximab — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/ublituximab/",
+      "filename": "ms_ublituximab.md",
+      "category": "ms_drug",
+      "tags": [
+        "ms",
+        "ublituximab",
+        "immunotherapy",
+        "b_cell_depletion",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "a60a546d8cc05eb489aa83846173373ab4c66752cb52407ec03998038459eb3d",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Ublituximab",
+          "Dosierung",
+          "Kontraindikation"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_relapse_therapy",
+      "source_name": "Schubtherapie — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/schubtherapie/",
+      "filename": "ms_relapse_therapy.md",
+      "category": "ms_overview",
+      "tags": [
+        "ms",
+        "relapse",
+        "methylprednisolone",
+        "steroids",
+        "emergency"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "633da07733d0ec21afedfc2bb62c13b4b52257014fd616389e77efabeb8ba647",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Schub",
+          "Methylprednisolon",
+          "1000 mg"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "1000 mg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ms_special_situations",
+      "source_name": "Spezialsituationen — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/wirkstoff/spezialsituationen/",
+      "filename": "ms_special_situations.md",
+      "category": "ms_overview",
+      "tags": [
+        "ms",
+        "special_situations",
+        "pregnancy",
+        "surgery",
+        "infection",
+        "immunotherapy"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "58ae23845dac4dad2230f70a3e6c306fa94a99c4e5f71832328c1c35c4fbe404",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "MS",
+          "Schwangerschaft",
+          "Operation"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_therapy_schema",
+      "source_name": "Therapieschema MS — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/therapieschema-ms/",
+      "filename": "ms_therapy_schema.md",
+      "category": "ms_overview",
+      "tags": [
+        "ms",
+        "therapy_schema",
+        "wash_out",
+        "switch",
+        "escalation",
+        "treatment_algorithm"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "c1d7ddb9ab1d45e346695c16bfcc696c896ed31ba7c3ce38ebc03fc45ee23f3c",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Therapieschema",
+          "MS"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_first_diagnosis",
+      "source_name": "Erstdiagnose SOP — MS Qualitätshandbuch",
+      "url": "https://ms-qualitaetshandbuch.de/erstdiagnose-sop/",
+      "filename": "ms_first_diagnosis.md",
+      "category": "ms_overview",
+      "tags": [
+        "ms",
+        "first_diagnosis",
+        "diagnosis",
+        "mri",
+        "csf",
+        "sop"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "377e03cb1c3700d5dfed637960b6dacbe4155f3ecda0b0507e1a1cd3d6fd0777",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Erstdiagnose",
+          "MS",
+          "MRT",
+          "Diagnose"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ms_pregnancy",
+      "source_name": "MS und Kinderwunsch — Sicherheitsdaten Schwangerschaft",
+      "url": "https://ms-und-kinderwunsch.de/sicherheitsdaten-in-schwangerschaft-und-stillzeit.html",
+      "filename": "ms_pregnancy.md",
+      "category": "ms_pregnancy",
+      "tags": [
+        "ms",
+        "pregnancy",
+        "breastfeeding",
+        "family_planning",
+        "dmg",
+        "safety"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "eb63eeb5350ed999bda4f677df3ad172f46c599d5961feff1719ff81cd1d4dc4",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {
+        "682c6894dab4b0f95247b6a216d0e523f3604932a98dcb204be1454f129a2f69": {
+          "url": "https://ms-und-kinderwunsch.de/img/msuk.jpg",
+          "extracted_text": "KEIN KLINISCHER INHALT"
+        }
+      },
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\ms_pregnancy_20260503_682c6894.jpg",
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\ms_pregnancy_20260503_682c6894.jpg"
+      ],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Schwangerschaft",
+          "MS",
+          "Stillzeit",
+          "Sicherheit"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "kknms_vaccination_strategy",
+      "source_name": "KKNMS Impfstrategie (Jan 2026)",
+      "url": "https://kompetenznetz-multiplesklerose.de/wichtige-aktualisierung-der-impfstrategie",
+      "filename": "kknms_vaccination_strategy.md",
+      "category": "ms_vaccination",
+      "tags": [
+        "ms",
+        "vaccination",
+        "kknms",
+        "immunotherapy",
+        "live_vaccine",
+        "inactivated_vaccine"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "10cb1605533066f81274649d85b9aca8625aa1e0cfec23d6b5e5cc606c448792",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "MS",
+          "KKNMS"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "kknms_vaccination_pocketcard",
+      "source_name": "KKNMS Pocketcard Impfen (Jan 2026)",
+      "url": "https://kompetenznetz-multiplesklerose.de/wp-content/uploads/2026/01/KKNMS_Pocketcard-Impfen_Update-16.01.2026_FINAL.pdf",
+      "filename": "kknms_vaccination_pocketcard.md",
+      "category": "ms_vaccination",
+      "tags": [
+        "ms",
+        "vaccination",
+        "kknms",
+        "pocketcard",
+        "timing",
+        "immunotherapy"
+      ],
+      "scrape_type": "pdf",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "48ca5c564884d4280f649d6de8274c9869be814b81168b579811b37e7c88b9ac",
+      "status": "ok",
+      "enable_vision": false,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null
+    },
+    {
+      "id": "vacmac_recommendations",
+      "source_name": "VAC-MAC Impfempfehlungen",
+      "url": "https://vac-mac.de/themen/impfempfehlungen/",
+      "filename": "vacmac_recommendations.md",
+      "category": "ms_vaccination",
+      "tags": [
+        "ms",
+        "vaccination",
+        "vac_mac",
+        "recommendations",
+        "immunotherapy"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "9dfeea5b69365faac41c5b7ca4d23a338bebb3482ec71de25b9f356c04b7d0da",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Impfempfehlung",
+          "MS"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "vacmac_efficacy",
+      "source_name": "VAC-MAC Impfwirkung",
+      "url": "https://vac-mac.de/themen/impfwirkung/",
+      "filename": "vacmac_efficacy.md",
+      "category": "ms_vaccination",
+      "tags": [
+        "ms",
+        "vaccination",
+        "vac_mac",
+        "efficacy",
+        "immune_response",
+        "immunotherapy"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "5ee2e6a366860f57c6e0d8c60036de0ee3b12ae8f5b6e0c5e393a36c296faf92",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Impfwirkung",
+          "MS"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "mg_azathioprine",
+      "source_name": "Azathioprin — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/azathioprin/",
+      "filename": "mg_azathioprine.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "azathioprine",
+        "immunosuppression",
+        "lab_monitoring",
+        "off_label_ms"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:47 UTC",
+      "content_hash": "f41dc80afebbb0ec95dbba6769de2cd0c501a65396c79f1c898a7f19a00ff920",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:47 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Azathioprin",
+          "Dosierung",
+          "Myasthenie"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "mg_eculizumab",
+      "source_name": "Eculizumab — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/eculizumab/",
+      "filename": "mg_eculizumab.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "eculizumab",
+        "complement_inhibitor",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "a6564f14cf89fc791504205f6f09fbd2ea6978feb32828c98fc3467f18f2e364",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Eculizumab",
+          "Dosierung",
+          "Myasthenie",
+          "Komplement"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "mg_efgartigimod",
+      "source_name": "Efgartigimod — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/efgartigimod/",
+      "filename": "mg_efgartigimod.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "efgartigimod",
+        "fcrn_inhibitor",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "dafc57a458a0948faf83020862648df82be8a0925771904bfea88f9a7333c59e",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {
+        "75ef47af036e20dff1536a4c30e0307328164ce9f0bbce3c04f61420085e3677": {
+          "url": "https://myasthenie-qualitaetshandbuch.de/wp-content/uploads/2023/07/DMG_2304.2_FINAL_efgartigimod_dosierung.png",
+          "extracted_text": "# Efgartigimod – Dosierung und Dosisberechnung\n\n---\n\n## Konzentration\n\n20 mg/ml Konzentrat in 20 ml Vials = 400 mg Wirkstoff\n\n---\n\n## Dosierung\n\n| Gewichtsbereich | Anzahl Vials |\n|----------------|--------------|\n| 0 – 40 kg | 1 Vial |\n| 40 – 80 kg | 2 Vials |\n| > 80 kg | 3 Vials |\n\n**Maximaldosis: 1200 mg Wirkstoff** entspricht 120 kg Körpergewicht.\n(Wenn > 120 kg: zugelassene Maximaldosis)\n\n---\n\n## Dosisberechnung Infusion am Beispiel einer 90 kg schweren Person\n\n$$\\text{Körpergewicht (PatientIn)} \\times \\frac{\\text{Dosierung}}{\\text{Konzentration}} = \\frac{90}{2} \\text{ ml} = \\textbf{45 ml Efgartigimod}$$\n\n- Körpergewicht: **90 kg**\n- Dosierung: **10 mg/kg** *(gekürzt)*\n- Konzentration: **20 mg/ml** *(gekürzt)*\n- Kürzen des Bruchs: **90/2 ml**\n- Benötigte Menge: **45 ml** Efgartigimod\n\n---\n\n## Benötigte Menge Natriumchlorid\n\n**125 ml (Gesamtvolumen der Infusion)** − 45 ml (Efgartigimod) = **85 ml (0,9% NaCl)**"
+        }
+      },
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\mg_efgartigimod_20260503_75ef47af.png"
+      ],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Efgartigimod",
+          "Dosierung",
+          "Myasthenie"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "mg_gcs",
+      "source_name": "Glukokortikoide — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/glukokortikosteroide-gks/",
+      "filename": "mg_gcs.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "glucocorticoids",
+        "steroids",
+        "prednisolone",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "a6fee3f8c0ae8069341568cf6c334a4e8824f81af2d71ec87196d3e95d64a3a8",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Glukokortikoid",
+          "Prednisolon",
+          "Myasthenie",
+          "Dosierung"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "mg_ivig",
+      "source_name": "IVIG — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/intravenoese-immunglobuline/",
+      "filename": "mg_ivig.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "ivig",
+        "immunoglobulin",
+        "crisis",
+        "emergency"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "71a133350f3aa4900f7e16ea6c8fc4e88acd61da3b032b08c03c228544507601",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Immunglobulin",
+          "IVIG",
+          "Myasthenie",
+          "Dosierung"
+        ],
+        "numeric_ranges": [
+          {
+            "keyword": "2 g/kg",
+            "type": "string_present"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mg_methotrexate",
+      "source_name": "Methotrexat — Myasthenie Qualitätshandbuch",
+      "url": "https://myasthenie-qualitaetshandbuch.de/wirkstoff/methotrexat-mtx/",
+      "filename": "mg_methotrexate.md",
+      "category": "myasthenia_drug",
+      "tags": [
+        "myasthenia",
+        "methotrexate",
+        "mtx",
+        "immunosuppression",
+        "off_label",
+        "lab_monitoring"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "2a2061905d4fe3cb5aa0e988d46e9c36b11704b738d2b5789e4b549073964e0a",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Methotrexat",
+          "MTX",
+          "Myasthenie",
+          "Dosierung"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "alzheimer_handbook",
+      "source_name": "Alzheimer Qualitätshandbuch",
+      "url": "https://alzheimer-qualitaetshandbuch.de",
+      "filename": "alzheimer_handbook.md",
+      "category": "alzheimer",
+      "tags": [
+        "alzheimer",
+        "dementia",
+        "diagnosis",
+        "therapy",
+        "cholinesterase_inhibitor",
+        "memantine"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "19503d0465d182c728b5dfe605b8fc328fe8df6b4be74a1ea87318bcf36a0b4d",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Alzheimer",
+          "Demenz",
+          "Therapie"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "dgn_guidelines",
+      "source_name": "DGN Leitlinien",
+      "url": "https://dgn.org/leitlinien",
+      "filename": "dgn_guidelines_index.md",
+      "category": "guideline_index",
+      "tags": [
+        "guidelines",
+        "dgn",
+        "neurology",
+        "all_diagnoses"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "1392eced63e8fb1994188226941d2129e3d189939d7f9b45bfa2a27058a3daa0",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "Leitlinie",
+          "DGN"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "ean_guidelines",
+      "source_name": "EAN Guidelines",
+      "url": "https://www.ean.org/research/ean-guidelines",
+      "filename": "ean_guidelines_index.md",
+      "category": "guideline_index",
+      "tags": [
+        "guidelines",
+        "ean",
+        "neurology",
+        "all_diagnoses"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:57 UTC",
+      "content_hash": "8069fbb0c05a1053da6b5db2035ef8020797ccb8bb996a690c3622eefe4a5c9e",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:57 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "guideline",
+          "EAN"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "aan_guidelines",
+      "source_name": "AAN Guidelines",
+      "url": "https://aan.com/Guidelines",
+      "filename": "aan_guidelines_index.md",
+      "category": "guideline_index",
+      "tags": [
+        "guidelines",
+        "aan",
+        "neurology",
+        "all_diagnoses"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "0af3d06fcc52c90f3b86b709d512fde47ef3001171f20b0b8828e650c1e69797",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {
+        "63e80acdb59d4290ea8add3397d793d2f974cd86af55582e86846fc126a653fe": {
+          "url": "https://aanassets.azureedge.net/uploadedfiles/edd5a608b6ff4081a321cf9a5294c451/90154b95f3604d9fbcb6853732e3625f.png",
+          "extracted_text": "KEIN KLINISCHER INHALT"
+        },
+        "65efacad39f49009609b3ed5f2b309618ec2189a78c0f8bd8449198b50ee07e6": {
+          "url": "https://aanassets.azureedge.net/uploadedfiles/99c284bdd9f846deac6cee55f9b24b67/e30ed270a7c94e15a686e26d83bccb8d.png",
+          "extracted_text": "KEIN KLINISCHER INHALT\n\nDas Bild zeigt lediglich einen Mann im weißen Laborkittel mit Brille, der an einem Laptop arbeitet, überlagert mit einem grünen dekorativen Linienmuster. Es sind keine Tabellen, Fließtexte, Zahlenwerte oder klinisch relevante Inhalte sichtbar."
+        }
+      },
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\aan_guidelines_20260503_63e80acd.png",
+        "C:\\neuro-copilot-shared\\knowledge-base\\screenshots\\aan_guidelines_20260503_65efacad.png"
+      ],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "guideline",
+          "AAN",
+          "neurology"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "stiko",
+      "source_name": "STIKO — RKI Impfempfehlungen",
+      "url": "https://rki.de/stiko",
+      "filename": "stiko_index.md",
+      "category": "vaccination_general",
+      "tags": [
+        "vaccination",
+        "stiko",
+        "rki",
+        "general_vaccination"
+      ],
+      "scrape_type": "html_page",
+      "last_updated": "2026-05-03 12:45 UTC",
+      "content_hash": "d5d6eab9b28d3e417ec8da2d1ffa35b2cfeaddec0a3234c25b91ed3a7c1f0991",
+      "status": "ok",
+      "enable_vision": true,
+      "image_hashes": {},
+      "last_scraped": "2026-05-03 12:45 UTC",
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null,
+      "validation_rules": {
+        "must_contain": [
+          "STIKO",
+          "Impfung",
+          "Empfehlung"
+        ],
+        "numeric_ranges": []
+      }
+    },
+    {
+      "id": "fachinfo",
+      "source_name": "Fachinfo.de — Fachinformationen",
+      "url": "https://fachinfo.de",
+      "filename": null,
+      "category": "reference_portal",
+      "tags": [
+        "drug_information",
+        "approval",
+        "dosing",
+        "contraindications"
+      ],
+      "scrape_type": "reference_only",
+      "last_updated": null,
+      "content_hash": null,
+      "status": "reference_only",
+      "enable_vision": false,
+      "image_hashes": {},
+      "last_scraped": null,
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null
+    },
+    {
+      "id": "ebm_billing",
+      "source_name": "KBV EBM Abrechnungsziffern",
+      "url": "https://kbv.de/html/ebm.php",
+      "filename": null,
+      "category": "reference_portal",
+      "tags": [
+        "ebm",
+        "billing",
+        "gkv",
+        "abrechnungsziffern"
+      ],
+      "scrape_type": "reference_only",
+      "last_updated": null,
+      "content_hash": null,
+      "status": "reference_only",
+      "enable_vision": false,
+      "image_hashes": {},
+      "last_scraped": null,
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null
+    },
+    {
+      "id": "social_law_bmas",
+      "source_name": "BMAS — Bundesministerium für Arbeit und Soziales",
+      "url": "https://bmas.de",
+      "filename": null,
+      "category": "reference_portal",
+      "tags": [
+        "social_law",
+        "disability",
+        "rehabilitation",
+        "sgb"
+      ],
+      "scrape_type": "reference_only",
+      "last_updated": null,
+      "content_hash": null,
+      "status": "reference_only",
+      "enable_vision": false,
+      "image_hashes": {},
+      "last_scraped": null,
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null
+    },
+    {
+      "id": "pension_insurance",
+      "source_name": "Deutsche Rentenversicherung",
+      "url": "https://deutsche-rentenversicherung.de",
+      "filename": null,
+      "category": "reference_portal",
+      "tags": [
+        "social_law",
+        "pension",
+        "em_rente",
+        "rehabilitation",
+        "drv"
+      ],
+      "scrape_type": "reference_only",
+      "last_updated": null,
+      "content_hash": null,
+      "status": "reference_only",
+      "enable_vision": false,
+      "image_hashes": {},
+      "last_scraped": null,
+      "uncertain_count": 0,
+      "screenshot_paths": [],
+      "vision_batch_id": null
+    }
+  ]
+}
